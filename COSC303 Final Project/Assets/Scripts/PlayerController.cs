@@ -12,6 +12,7 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField] private float jumpPower = 8.0f;
     [SerializeField] private float gravity = 10.0f;
+    public Quaternion TargetRotation { get; private set; }
 
     private Camera MainCamera;
     private CharacterController characterController;
@@ -26,6 +27,11 @@ public class PlayerController : MonoBehaviour
     private float lookAngle = 0.0f;
 
     private float LookSensitivity = 0.2f;
+    
+    private void Awake()
+    {
+        TargetRotation = transform.rotation;
+    }
     private void Start()
     {
         MainCamera = GetComponentInChildren<Camera>();
@@ -85,5 +91,11 @@ public class PlayerController : MonoBehaviour
 
         MainCamera.transform.localRotation = Quaternion.Euler(lookAngle, 0, 0);
         transform.rotation *= Quaternion.Euler(0, mouseDelta.x * LookSensitivity, 0);
+        TargetRotation = Quaternion.Euler(lookAngle, 0, 0);
+
+    }
+    public void ResetTargetRotation()
+    {
+        TargetRotation = transform.rotation;
     }
 }

@@ -53,7 +53,7 @@ public class PortalCam : MonoBehaviour
             return;
         }
 
-        if (portals[0].Render.isVisible)
+        if (portals[0].Renderer.isVisible)
         {
             portalCamera.targetTexture = temp1;
             for (int i = iterations - 1; i >= 0; --i)
@@ -62,7 +62,7 @@ public class PortalCam : MonoBehaviour
             }
         }
 
-        if (portals[1].Render.isVisible)
+        if (portals[1].Renderer.isVisible)
         {
             portalCamera.targetTexture = temp2;
             for (int i = iterations - 1; i >= 0; --i)
@@ -74,8 +74,8 @@ public class PortalCam : MonoBehaviour
 
     private void RenderCamera(Portal src, Portal dest, int iteration, ScriptableRenderContext context)
     {
-        Transform inTransform = src.Transform;
-        Transform outTransform = dest.Transform;
+        Transform inTransform = src.transform;
+        Transform outTransform = dest.transform;
 
         Transform cameraTransform = portalCamera.transform;
         cameraTransform.position = transform.position;

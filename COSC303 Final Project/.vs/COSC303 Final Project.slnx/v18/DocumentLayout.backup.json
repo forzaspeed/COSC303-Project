@@ -3,31 +3,142 @@
   "WorkspaceRootPath": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portalableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\placeportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\placeportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\ppair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ppair.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
     {
-      "Orientation": 0,
+      "Orientation": 1,
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "DockedHeight": 340,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "PlayerController.cs",
               "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
               "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlayerController.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAuwDAAAAA8AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-29T19:42:17.286Z",
-              "EditorCaption": ""
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlacePortal.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlacePortal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlacePortal.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlacePortal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlacePortal.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:19:57.205Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Portal.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\Portal.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Portal.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\Portal.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Portal.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAQwKwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T00:34:45.164Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PortalCam.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalCam.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalCam.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAqwFEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:42:53.281Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PortalableObject.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalableObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalableObject.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalableObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalableObject.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAE0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:45:51.466Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PPair.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PPair.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PPair.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PPair.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PPair.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T17:38:06.01Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 60,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
