@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portalableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalableobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\placeportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\placeportal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Runtime\\UniversalRenderPipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Runtime\\UniversalRenderPipeline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\jccsp\\documents\\github\\cosc303 project\\cosc303 final project\\assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\portalcam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,17 +38,17 @@
       "DocumentGroups": [
         {
           "DockedHeight": 340,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "PlayerController.cs",
               "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
               "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlayerController.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA5wAwAAAA0AAAAAAAAAA==",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwF0AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-29T19:42:17.286Z",
               "IsPinned": true,
@@ -49,13 +57,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "PlacePortal.cs",
               "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlacePortal.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlacePortal.cs",
               "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PlacePortal.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlacePortal.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAADwvxYAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv0YAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-22T17:19:57.205Z",
               "IsPinned": true,
@@ -64,13 +72,55 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Unlit.shader",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Shaders\\Unlit.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-23T14:22:48.366Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PortalCam.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalCam.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalCam.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAA8wDUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:32:40.229Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "PortalableObject.cs",
+              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalableObject.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalableObject.cs",
+              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalableObject.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PortalableObject.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwEQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T06:20:06.593Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Portal.cs",
               "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\Portal.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Portal.cs",
               "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\Portal.cs",
               "RelativeToolTip": "Assets\\Scripts\\Portal.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKwAAABKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T00:34:45.164Z",
               "EditorCaption": "",
@@ -78,7 +128,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "UniversalRenderPipeline.cs",
               "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Runtime\\UniversalRenderPipeline.cs",
               "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@ffe395a3a1d1\\Runtime\\UniversalRenderPipeline.cs",
@@ -87,22 +137,7 @@
               "ViewState": "AgIAABMCAAAAAAAAAAAowCUCAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-23T03:29:23.156Z",
-              "EditorCaption": "",
               "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "PortalCam.cs",
-              "DocumentMoniker": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\PortalCam.cs",
-              "ToolTip": "C:\\Users\\jccsp\\Documents\\GitHub\\COSC303 Project\\COSC303 Final Project\\Assets\\Scripts\\PortalCam.cs",
-              "RelativeToolTip": "Assets\\Scripts\\PortalCam.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAcwG8AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T01:42:53.281Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
             }
           ]
         },

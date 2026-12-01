@@ -19,6 +19,18 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
 Starting Unity Data Store Application
+[Error] Failed to remove data for hash d92758e8917ed1167af9eba80d8fa930. Failure received from service
+0x00007ff6e078ce65 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff6e0750075 (Unity.DataStore) uds_cleanup
+0x00007ff6e073ee6f (Unity.DataStore) 
+0x00007ff6e074015d (Unity.DataStore) 
+0x00007ff6e0727395 (Unity.DataStore) 
+0x00007ff6e072681a (Unity.DataStore) 
+0x00007ff6e0726aff (Unity.DataStore) 
+0x00007ff6e07228b5 (Unity.DataStore) 
+0x00007ff6e07a88f4 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff92a0fdda7 (KERNEL32) BaseThreadInitThunk
+0x00007ff92b859c5c (ntdll) RtlUserThreadStart
+
 Unity Data Store Application Complete
-[Warning] Shutting down service while there are still connected clients, client count = 3
 Shut down UDS service system complete

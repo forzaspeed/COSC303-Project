@@ -91,7 +91,7 @@ public class PlayerController : MonoBehaviour
 
         MainCamera.transform.localRotation = Quaternion.Euler(lookAngle, 0, 0);
         transform.rotation *= Quaternion.Euler(0, mouseDelta.x * LookSensitivity, 0);
-        TargetRotation = Quaternion.Euler(lookAngle, 0, 0);
+        TargetRotation = transform.rotation * Quaternion.Euler(lookAngle, 0, 0);
 
     }
     public void ResetTargetRotation()

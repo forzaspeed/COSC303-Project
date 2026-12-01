@@ -48,6 +48,10 @@ public class PortalCam : MonoBehaviour
     //renders the portals to the temporary textures if they are visible to the main camera
     void UpdateCamera(ScriptableRenderContext context, Camera camera)
     {
+        if (camera != mainCamera)
+        {
+            return;
+        }
         if (!portals[0].IsPlaced || !portals[1].IsPlaced)
         {
             return;
@@ -81,7 +85,7 @@ public class PortalCam : MonoBehaviour
         cameraTransform.position = transform.position;
         cameraTransform.rotation = transform.rotation;
 
-        for (int i = 0; i < iteration; ++i)
+        for (int i = 0; i <= iteration; ++i)
         {
             Vector3 relativePos = inTransform.InverseTransformPoint(cameraTransform.position);
             relativePos = Quaternion.Euler(0.0f, 180.0f, 0.0f) * relativePos;
